@@ -2,7 +2,22 @@
 
 A small, read-only Roblox Studio plugin for comparing scene complexity before and after edits. Intended for builders working on islands, maps, and effects-heavy worlds. Independent community project; not affiliated with Roblox.
 
-**Status: v0.1.0 prototype.** Core scanner tested with mock instances; Studio integration and performance on real projects are not yet verified. No claims of adoption or FPS gains.
+**Status:** v0.1.0 Preview — Basic installation, Workspace scanning, baseline comparison and object selection have been successfully tested in Roblox Studio. Large-scale scene testing is still pending.
+
+## Download
+
+[Download StudScope v0.1.0](https://github.com/xuz-alt/StudScope/releases/tag/v0.1.0)
+
+## Verified Studio tests
+
+- Local plugin installation.
+- Workspace scanning.
+- Detection of newly added parts.
+- Before-and-after scene comparison.
+- Selection of unanchored parts.
+- No visible errors after resolving duplicate installations.
+
+StudScope is free, open-source and released under the MIT License.
 
 ## Features
 
