@@ -5,8 +5,9 @@ A small, read-only Roblox Studio plugin for comparing scene complexity before an
 **Status:** v0.1.0 Preview — Basic installation, Workspace scanning, baseline comparison and object selection have been successfully tested in Roblox Studio. Large-scale scene testing is still pending.
 
 ## Download
-
 [Download StudScope v0.1.0](https://github.com/xuz-alt/StudScope/releases/tag/v0.1.0)
+## Screenshots
+<img width="1273" height="841" alt="StudScope_Studio_Test" src="https://github.com/user-attachments/assets/9f93e5e5-0258-424a-ba26-4b0a7087ae79" />
 
 ## Verified Studio tests
 
